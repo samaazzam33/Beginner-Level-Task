@@ -1,4 +1,3 @@
-# Beginner-Level-Task
 # Beginner Level Task
 
 ## Programming
