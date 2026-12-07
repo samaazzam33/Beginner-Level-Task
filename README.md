@@ -22,7 +22,7 @@ Query: [query.sql](query.sql)
 
 ![SQL result](Screenshot%202026-12-07%20175218.png)
 
-[Try the query on DB Fiddle]([https://www.db-fiddle.com/f/mp6bWHVz5Ar7JXHoT9rBVv/1](https://www.db-fiddle.com/f/mp6bWHVz5Ar7JXHoT9rBVv/3))
+[Try the query on DB Fiddle](https://www.db-fiddle.com/f/mp6bWHVz5Ar7JXHoT9rBVv/3)
 
 ## Files
 - `repeatLetters.js` → Programming Q1
